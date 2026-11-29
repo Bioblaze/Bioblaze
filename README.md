@@ -473,11 +473,11 @@ Node-based automation editor written in C++, exposed through MCP so AI can dynam
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/blazium-games/scripted_api_examples/pull/2) in [blazium-games/scripted_api_examples](https://github.com/blazium-games/scripted_api_examples)
-2. 🎉 Merged PR [#35](https://github.com/blazium-games/games_plugin/pull/35) in [blazium-games/games_plugin](https://github.com/blazium-games/games_plugin)
-3. 🎉 Merged PR [#80](https://github.com/blazium-games/games_cli/pull/80) in [blazium-games/games_cli](https://github.com/blazium-games/games_cli)
-4. 💪 Opened PR [#35](https://github.com/blazium-games/games_plugin/pull/35) in [blazium-games/games_plugin](https://github.com/blazium-games/games_plugin)
-5. 🎉 Merged PR [#34](https://github.com/blazium-games/games_plugin/pull/34) in [blazium-games/games_plugin](https://github.com/blazium-games/games_plugin)
+1. 🎉 Merged PR [#2](https://github.com/blazium-games/scripted_api_examples/pull/2) in [blazium-games/scripted_api_examples](https://github.com/blazium-games/scripted_api_examples)
+2. 💪 Opened PR [#2](https://github.com/blazium-games/scripted_api_examples/pull/2) in [blazium-games/scripted_api_examples](https://github.com/blazium-games/scripted_api_examples)
+3. 🎉 Merged PR [#35](https://github.com/blazium-games/games_plugin/pull/35) in [blazium-games/games_plugin](https://github.com/blazium-games/games_plugin)
+4. 🎉 Merged PR [#80](https://github.com/blazium-games/games_cli/pull/80) in [blazium-games/games_cli](https://github.com/blazium-games/games_cli)
+5. 💪 Opened PR [#35](https://github.com/blazium-games/games_plugin/pull/35) in [blazium-games/games_plugin](https://github.com/blazium-games/games_plugin)
 <!--END_SECTION:activity-->
 
 <sub>Auto-updated via [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme)</sub>
