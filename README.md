@@ -473,11 +473,11 @@ Node-based automation editor written in C++, exposed through MCP so AI can dynam
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#47](https://github.com/blazium-games/games_skill/pull/47) in [blazium-games/games_skill](https://github.com/blazium-games/games_skill)
-2. 💪 Opened PR [#136](https://github.com/blazium-games/games_docs/pull/136) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
-3. 🔒 Closed issue [#860](https://github.com/blazium-games/blazium/issues/860) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
-4. 🗣 Commented on [#849](https://github.com/blazium-games/blazium/issues/849#issuecomment-7262250210) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
-5. ❌ Closed PR [#837](https://github.com/blazium-games/blazium/pull/837) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
+1. 🎉 Merged PR [#137](https://github.com/blazium-games/games_docs/pull/137) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
+2. 🎉 Merged PR [#86](https://github.com/blazium-games/games_cli/pull/86) in [blazium-games/games_cli](https://github.com/blazium-games/games_cli)
+3. 💪 Opened PR [#86](https://github.com/blazium-games/games_cli/pull/86) in [blazium-games/games_cli](https://github.com/blazium-games/games_cli)
+4. 💪 Opened PR [#137](https://github.com/blazium-games/games_docs/pull/137) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
+5. 💪 Opened PR [#48](https://github.com/blazium-games/games_skill/pull/48) in [blazium-games/games_skill](https://github.com/blazium-games/games_skill)
 <!--END_SECTION:activity-->
 
 <sub>Auto-updated via [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme)</sub>
