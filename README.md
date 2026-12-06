@@ -473,11 +473,11 @@ Node-based automation editor written in C++, exposed through MCP so AI can dynam
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#15](https://github.com/blazium-games/games_unreal/pull/15) in [blazium-games/games_unreal](https://github.com/blazium-games/games_unreal)
-2. 🎉 Merged PR [#17](https://github.com/blazium-games/games_unity/pull/17) in [blazium-games/games_unity](https://github.com/blazium-games/games_unity)
-3. 💪 Opened PR [#52](https://github.com/blazium-games/games_launcher/pull/52) in [blazium-games/games_launcher](https://github.com/blazium-games/games_launcher)
-4. 💪 Opened PR [#15](https://github.com/blazium-games/games_unreal/pull/15) in [blazium-games/games_unreal](https://github.com/blazium-games/games_unreal)
-5. 💪 Opened PR [#17](https://github.com/blazium-games/games_unity/pull/17) in [blazium-games/games_unity](https://github.com/blazium-games/games_unity)
+1. 🚀 Published release [sdk-v2.3.1](https://github.com/blazium-games/games_sdk/releases/tag/sdk-v2.3.1) in [blazium-games/games_sdk](https://github.com/blazium-games/games_sdk)
+2. 🎉 Merged PR [#869](https://github.com/blazium-games/blazium/pull/869) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
+3. 🎉 Merged PR [#15](https://github.com/blazium-games/games_unreal/pull/15) in [blazium-games/games_unreal](https://github.com/blazium-games/games_unreal)
+4. 🎉 Merged PR [#17](https://github.com/blazium-games/games_unity/pull/17) in [blazium-games/games_unity](https://github.com/blazium-games/games_unity)
+5. 💪 Opened PR [#52](https://github.com/blazium-games/games_launcher/pull/52) in [blazium-games/games_launcher](https://github.com/blazium-games/games_launcher)
 <!--END_SECTION:activity-->
 
 <sub>Auto-updated via [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme)</sub>
