@@ -473,11 +473,11 @@ Node-based automation editor written in C++, exposed through MCP so AI can dynam
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#194](https://github.com/blazium-games/support/issues/194) in [blazium-games/support](https://github.com/blazium-games/support)
-2. 🗣 Commented on [#194](https://github.com/blazium-games/support/issues/194#issuecomment-7564916769) in [blazium-games/support](https://github.com/blazium-games/support)
-3. 💪 Opened PR [#873](https://github.com/blazium-games/blazium/pull/873) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
-4. 🚀 Published release [sdk-v2.3.3](https://github.com/blazium-games/games_sdk/releases/tag/sdk-v2.3.3) in [blazium-games/games_sdk](https://github.com/blazium-games/games_sdk)
-5. 🎉 Merged PR [#55](https://github.com/blazium-games/games_skill/pull/55) in [blazium-games/games_skill](https://github.com/blazium-games/games_skill)
+1. ❗ Opened issue [#652](https://github.com/pathintegral-institute/mcpm.sh/issues/652) in [pathintegral-institute/mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)
+2. 💪 Opened PR [#1067](https://github.com/Kilo-Org/kilo-marketplace/pull/1067) in [Kilo-Org/kilo-marketplace](https://github.com/Kilo-Org/kilo-marketplace)
+3. 💪 Opened PR [#700](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/700) in [sylviangth/awesome-remote-mcp-servers](https://github.com/sylviangth/awesome-remote-mcp-servers)
+4. 💪 Opened PR [#3850](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/3850) in [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers)
+5. 💪 Opened PR [#9012](https://github.com/TensorBlock/awesome-mcp-servers/pull/9012) in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
 <!--END_SECTION:activity-->
 
 <sub>Auto-updated via [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme)</sub>
