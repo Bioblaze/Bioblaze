@@ -473,11 +473,11 @@ Node-based automation editor written in C++, exposed through MCP so AI can dynam
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#897](https://github.com/blazium-games/blazium/pull/897) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
-2. 🎉 Merged PR [#18](https://github.com/blazium-games/games_unity/pull/18) in [blazium-games/games_unity](https://github.com/blazium-games/games_unity)
-3. 🎉 Merged PR [#52](https://github.com/blazium-games/games_plugin/pull/52) in [blazium-games/games_plugin](https://github.com/blazium-games/games_plugin)
-4. 🎉 Merged PR [#16](https://github.com/blazium-games/games_unreal/pull/16) in [blazium-games/games_unreal](https://github.com/blazium-games/games_unreal)
-5. 🎉 Merged PR [#1](https://github.com/blazium-games/defold/pull/1) in [blazium-games/defold](https://github.com/blazium-games/defold)
+1. 💪 Opened PR [#1](https://github.com/blazium-games/xbox_module_tests/pull/1) in [blazium-games/xbox_module_tests](https://github.com/blazium-games/xbox_module_tests)
+2. 💪 Opened PR [#1](https://github.com/blazium-games/twitchapi_module_tests/pull/1) in [blazium-games/twitchapi_module_tests](https://github.com/blazium-games/twitchapi_module_tests)
+3. 💪 Opened PR [#2](https://github.com/blazium-games/town_sdk_module_tests/pull/2) in [blazium-games/town_sdk_module_tests](https://github.com/blazium-games/town_sdk_module_tests)
+4. 💪 Opened PR [#2](https://github.com/blazium-games/tiled_importer_module_tests/pull/2) in [blazium-games/tiled_importer_module_tests](https://github.com/blazium-games/tiled_importer_module_tests)
+5. 💪 Opened PR [#1](https://github.com/blazium-games/steam_module_tests/pull/1) in [blazium-games/steam_module_tests](https://github.com/blazium-games/steam_module_tests)
 <!--END_SECTION:activity-->
 
 <sub>Auto-updated via [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme)</sub>
