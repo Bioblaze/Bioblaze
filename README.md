@@ -473,11 +473,11 @@ Node-based automation editor written in C++, exposed through MCP so AI can dynam
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1068](https://github.com/blazium-games/blazium/pull/1068) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
-2. 🎉 Merged PR [#17](https://github.com/blazium-games/games_defold/pull/17) in [blazium-games/games_defold](https://github.com/blazium-games/games_defold)
-3. 🎉 Merged PR [#418](https://github.com/blazium-games/games_docs/pull/418) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
-4. 🎉 Merged PR [#420](https://github.com/blazium-games/games_docs/pull/420) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
-5. 🎉 Merged PR [#417](https://github.com/blazium-games/games_docs/pull/417) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
+1. 🎉 Merged PR [#2](https://github.com/blazium-games/template_3d_lan/pull/2) in [blazium-games/template_3d_lan](https://github.com/blazium-games/template_3d_lan)
+2. 🎉 Merged PR [#426](https://github.com/blazium-games/games_docs/pull/426) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
+3. 🎉 Merged PR [#2](https://github.com/blazium-games/template_3d_fps_combat/pull/2) in [blazium-games/template_3d_fps_combat](https://github.com/blazium-games/template_3d_fps_combat)
+4. 🎉 Merged PR [#145](https://github.com/blazium-games/games_cli/pull/145) in [blazium-games/games_cli](https://github.com/blazium-games/games_cli)
+5. 💪 Opened PR [#145](https://github.com/blazium-games/games_cli/pull/145) in [blazium-games/games_cli](https://github.com/blazium-games/games_cli)
 <!--END_SECTION:activity-->
 
 <sub>Auto-updated via [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme)</sub>
