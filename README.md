@@ -473,11 +473,11 @@ Node-based automation editor written in C++, exposed through MCP so AI can dynam
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#9](https://github.com/blazium-games/crash_reporter_module_tests/pull/9) in [blazium-games/crash_reporter_module_tests](https://github.com/blazium-games/crash_reporter_module_tests)
-2. 💪 Opened PR [#1023](https://github.com/blazium-games/blazium/pull/1023) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
-3. 💪 Opened PR [#1022](https://github.com/blazium-games/blazium/pull/1022) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
-4. 💪 Opened PR [#10](https://github.com/blazium-games/games_defold/pull/10) in [blazium-games/games_defold](https://github.com/blazium-games/games_defold)
-5. 🎉 Merged PR [#8](https://github.com/blazium-games/crash_reporter_module_tests/pull/8) in [blazium-games/crash_reporter_module_tests](https://github.com/blazium-games/crash_reporter_module_tests)
+1. 🚀 Published release [[release] Blazium Engine v0.9.155](https://github.com/blazium-games/blazium/releases/tag/v0.9.155) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
+2. 🎉 Merged PR [#82](https://github.com/blazium-games/games_plugin/pull/82) in [blazium-games/games_plugin](https://github.com/blazium-games/games_plugin)
+3. ❌ Closed PR [#12](https://github.com/blazium-games/games_defold/pull/12) in [blazium-games/games_defold](https://github.com/blazium-games/games_defold)
+4. 🗣 Commented on [#12](https://github.com/blazium-games/games_defold/pull/12#issuecomment-8113350511) in [blazium-games/games_defold](https://github.com/blazium-games/games_defold)
+5. 💪 Opened PR [#77](https://github.com/blazium-games/games_launcher/pull/77) in [blazium-games/games_launcher](https://github.com/blazium-games/games_launcher)
 <!--END_SECTION:activity-->
 
 <sub>Auto-updated via [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme)</sub>
