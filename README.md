@@ -473,11 +473,11 @@ Node-based automation editor written in C++, exposed through MCP so AI can dynam
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#7431](https://github.com/github/awesome-copilot/issues/7431#issuecomment-8172570243) in [github/awesome-copilot](https://github.com/github/awesome-copilot)
-2. 🎉 Merged PR [#78](https://github.com/blazium-games/games_skill/pull/78) in [blazium-games/games_skill](https://github.com/blazium-games/games_skill)
-3. 💪 Opened PR [#78](https://github.com/blazium-games/games_skill/pull/78) in [blazium-games/games_skill](https://github.com/blazium-games/games_skill)
-4. 🎉 Merged PR [#475](https://github.com/blazium-games/games_docs/pull/475) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
-5. 💪 Opened PR [#475](https://github.com/blazium-games/games_docs/pull/475) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
+1. 🎉 Merged PR [#486](https://github.com/blazium-games/games_docs/pull/486) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
+2. 💪 Opened PR [#486](https://github.com/blazium-games/games_docs/pull/486) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
+3. 🎉 Merged PR [#1014](https://github.com/blazium-games/blazium/pull/1014) in [blazium-games/blazium](https://github.com/blazium-games/blazium)
+4. ❌ Closed PR [#144](https://github.com/blazium-games/games_docs/pull/144) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
+5. 🗣 Commented on [#144](https://github.com/blazium-games/games_docs/pull/144#issuecomment-8179978132) in [blazium-games/games_docs](https://github.com/blazium-games/games_docs)
 <!--END_SECTION:activity-->
 
 <sub>Auto-updated via [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme)</sub>
